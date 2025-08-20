@@ -1,0 +1,10 @@
+1.Create a new space or hugging face
+2.on the top of the right corner (3 dots)
+3.click on clone repository
+4. create a new folder on a local system
+5.git clone command(copy paste)
+6. have aal the relevant file in the git folder
+7. git status 
+8. git add
+9.git commit -m ""
+10.git push
